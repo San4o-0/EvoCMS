@@ -1,0 +1,196 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "46c6f85e26ea559f56230e8b4f2b5a05",
+    "packages": [
+        {
+            "name": "evolution-cms-extras/doclister",
+            "version": "2.5.2.4",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/evolution-cms-extras/DocLister.git",
+                "reference": "1e8cba23b435edbc64dd80b24c9b796f806ff15a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/evolution-cms-extras/DocLister/zipball/1e8cba23b435edbc64dd80b24c9b796f806ff15a",
+                "reference": "1e8cba23b435edbc64dd80b24c9b796f806ff15a",
+                "shasum": ""
+            },
+            "require-dev": {
+                "agelxnash/modx-evo-database": "1.4.*",
+                "phpunit/phpunit": "4.2.*"
+            },
+            "type": "evolutioncms-snippet",
+            "extra": {
+                "laravel": {
+                    "files": [
+                        {
+                            "source": "assets/",
+                            "destination": ""
+                        }
+                    ],
+                    "providers": [
+                        "EvolutionCMS\\DocLister\\DocListerServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "EvolutionCMS\\DocLister\\": "src"
+                },
+                "classmap": [
+                    "assets/snippets/DocLister/",
+                    "assets/lib/"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0"
+            ],
+            "description": "evocms package for work with documents",
+            "support": {
+                "source": "https://github.com/evolution-cms-extras/DocLister/tree/2.5.2.4"
+            },
+            "time": "2020-12-21T15:41:10+00:00"
+        },
+        {
+            "name": "evolution-cms-extras/formlister",
+            "version": "1.12.1.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/evolution-cms-extras/FormLister.git",
+                "reference": "8934b849cfe3ec2cf297e895231f06a31251d81a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/evolution-cms-extras/FormLister/zipball/8934b849cfe3ec2cf297e895231f06a31251d81a",
+                "reference": "8934b849cfe3ec2cf297e895231f06a31251d81a",
+                "shasum": ""
+            },
+            "require": {
+                "evolution-cms-extras/doclister": "*"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "files": [
+                        {
+                            "source": "assets/",
+                            "destination": ""
+                        }
+                    ],
+                    "providers": [
+                        "EvolutionCMS\\FormLister\\FormListerServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "EvolutionCMS\\FormLister\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Pathologic"
+                },
+                {
+                    "name": "Dmytro Lukianenko",
+                    "email": "dmi3yy@gmail.com"
+                }
+            ],
+            "description": "evocms package for work with any forms",
+            "support": {
+                "source": "https://github.com/evolution-cms-extras/FormLister/tree/1.12.1.1"
+            },
+            "time": "2020-12-08T13:55:16+00:00"
+        }
+    ],
+    "packages-dev": [
+        {
+            "name": "phpstan/phpstan",
+            "version": "2.2.2",
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/e5cc34d491a90e79c216d824f60fe21fd4d93bd6",
+                "reference": "e5cc34d491a90e79c216d824f60fe21fd4d93bd6",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^7.4|^8.0"
+            },
+            "conflict": {
+                "phpstan/phpstan-shim": "*"
+            },
+            "bin": [
+                "phpstan",
+                "phpstan.phar"
+            ],
+            "type": "library",
+            "autoload": {
+                "files": [
+                    "bootstrap.php"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Ondřej Mirtes"
+                },
+                {
+                    "name": "Markus Staab"
+                },
+                {
+                    "name": "Vincent Langlet"
+                }
+            ],
+            "description": "PHPStan - PHP Static Analysis Tool",
+            "keywords": [
+                "dev",
+                "static analysis"
+            ],
+            "support": {
+                "docs": "https://phpstan.org/user-guide/getting-started",
+                "forum": "https://github.com/phpstan/phpstan/discussions",
+                "issues": "https://github.com/phpstan/phpstan/issues",
+                "security": "https://github.com/phpstan/phpstan/security/policy",
+                "source": "https://github.com/phpstan/phpstan-src"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/ondrejmirtes",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/phpstan",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-06-05T09:00:01+00:00"
+        }
+    ],
+    "aliases": [],
+    "minimum-stability": "dev",
+    "stability-flags": {},
+    "prefer-stable": true,
+    "prefer-lowest": false,
+    "platform": {
+        "php": "^8.3",
+        "ext-pdo": "*",
+        "ext-json": "*",
+        "ext-readline": "*",
+        "ext-zip": "*"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
+}

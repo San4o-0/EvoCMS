@@ -1,0 +1,25 @@
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Evolution CMS runtime cache / logs / sessions (регенеруються автоматично)
+www/core/storage/bootstrap/*.pageCache.php
+www/core/storage/bootstrap/*.idx.php
+www/core/storage/logs/*.log
+www/core/storage/framework/sessions/*
+!www/core/storage/framework/sessions/.gitkeep
+www/core/storage/framework/cache/data/*
+www/assets/cache/store/*
+www/assets/thumbs/*
+!www/assets/thumbs/.gitkeep
+
+# Локальні логи PHP/сервера
+*.log
+
+# Документація розширень (задовгі імена файлів)
+www/assets/snippets/*/docs/
+www/vendor/evolution-cms-extras/*/assets/snippets/*/docs/
+
+# Дамп БД не комітимо
+dump/*.sql
